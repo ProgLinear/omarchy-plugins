@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "omar.theme-filters",
+  "name": "Theme Picker Filters",
+  "version": "1.0.0",
+  "author": "ProgLinear",
+  "description": "Omarchy theme picker with Dark, All, Light and Custom filters",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "ImagePicker.qml"
+  }
+}

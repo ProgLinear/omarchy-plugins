@@ -1,0 +1,14 @@
+{
+  "title": "Tmux sessions",
+  "default": "default",
+  "notRunning": "not running, will be created",
+  "newSession": "New session",
+  "newSessionHint": "start a fresh tmux session",
+  "attached": "attached",
+  "windows": {
+    "one": "%1 window",
+    "other": "%1 windows"
+  },
+  "hint": "↑↓ select · Enter open · Shift+Del kill · Esc close",
+  "confirmKill": "Kill session \"%1\"? Enter/Y yes · Esc/N no"
+}

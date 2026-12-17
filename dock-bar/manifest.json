@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "omar.bar",
+  "name": "Dock Bar",
+  "version": "1.0.0",
+  "author": "ProgLinear",
+  "description": "Omarchy status bar with macOS Dock-style hover magnification for the bottom-right widgets",
+  "kinds": [
+    "bar"
+  ],
+  "entryPoints": {
+    "bar": "Bar.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.bar"
+  }
+}

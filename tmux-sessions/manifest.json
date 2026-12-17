@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "omar.tmux-session",
+  "name": "Tmux Session Picker",
+  "version": "1.0.0",
+  "author": "ProgLinear",
+  "description": "Keyboard-driven picker that lists tmux sessions and opens, creates or kills them in a terminal",
+  "kinds": [
+    "overlay"
+  ],
+  "entryPoints": {
+    "overlay": "Picker.qml"
+  }
+}
